@@ -1,21 +1,43 @@
-MIT License
+MOTOSYN — END USER LICENSE AGREEMENT (EULA)
+Copyright (c) 2026 znortr. All Rights Reserved.
 
-Copyright (c) 2026 znortr
+1. GRANT OF LICENSE (FREE PERSONAL USE)
+The author ("Licensor") grants you a personal, non-exclusive, non-transferable,
+revocable, royalty-free license to download, install, and use the MotoSyn
+software and binary packages ("Software") solely for your own personal,
+non-commercial use.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. RESTRICTIONS
+You may NOT, and you may not permit others to:
+a) Reverse engineer, decompile, disassemble, decode, or otherwise attempt to
+   derive the source code, underlying ideas, algorithms, file formats, or
+   communication protocols of the Software, except to the strictly limited
+   extent expressly permitted by mandatory applicable law;
+b) Modify, adapt, translate, patch, tamper with, or create derivative works
+   based upon the Software or any part thereof;
+c) Redistribute, republish, mirror, host, sublicense, rent, lease, lend, sell,
+   or commercially exploit the Software (whether free of charge or for a fee)
+   without the prior written consent of the Licensor;
+d) Remove, obscure, or alter any copyright, trademark, or proprietary notices
+   contained in or on the Software.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+3. OWNERSHIP
+The Software is licensed, not sold. All title, ownership rights, and
+intellectual property rights in and to the Software remain exclusively with the
+Licensor.
 
+4. THIRD-PARTY TRADEMARKS DISCLAIMER
+MotoSyn is an independent software project. It is not affiliated with, endorsed
+by, or sponsored by Voge, Loncin, Carbit, EasyConnection, Google, or any other
+third-party manufacturer or software vendor. All third-party trademarks belong
+to their respective owners.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+USE OF THIS SOFTWARE IN CONNECTION WITH A MOTORCYCLE OR MOTOR VEHICLE IS AT
+YOUR SOLE RISK. ALWAYS COMPLY WITH APPLICABLE TRAFFIC LAWS AND DO NOT OPERATE
+THE APPLICATION WHILE RIDING. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF
+THE USE OR INABILITY TO USE THE SOFTWARE.
