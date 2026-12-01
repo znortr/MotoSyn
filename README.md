@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Platform-Android%2014%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform Android 14+" />
   <img src="https://img.shields.io/badge/Protocol-Carbit%20%2F%20EasyConnection-0078D4?style=for-the-badge" alt="Protocol Carbit / EasyConnection" />
   <img src="https://img.shields.io/badge/Connection-Ultra--Stable%20Mirroring-10B981?style=for-the-badge" alt="Connection Ultra-Stable Mirroring" />
-  <img src="https://img.shields.io/github/v/release/znortr/MotoSyn?style=for-the-badge&label=Latest%20Release&color=111827" alt="Latest Release" />
+   <!--<img src="https://img.shields.io/github/v/release/znortr/MotoSyn?style=for-the-badge&label=Latest%20Release&color=111827" alt="Latest Release" /> -->
   <a href="https://github.com/znortr/MotoSyn/releases/latest">
   <img src="https://img.shields.io/github/v/release/znortr/MotoSyn?style=for-the-badge&label=Latest%20Release&color=111827" alt="Latest Release" />
 </a>
