@@ -47,7 +47,7 @@ Instead of reinventing the wheel or relying on fragile Android Auto workarounds,
 | **Smart TFT Resolution & Custom Detail Level** | Automatically adapts output resolution to the exact dimensions reported by your motorcycle's TFT, with a **customizable detail/scaling slider** in Settings—and **full automatic restoration** of your phone's native resolution at the end of the ride. |
 | **Pocket Mode (Proximity Auto-Dimming)** | Drop your phone in your jacket pocket and ride: MotoSyn automatically applies the TFT full-screen resolution and uses the **proximity sensor to black out the screen**, saving battery and preventing accidental touches. |
 | **Handlebar Mode & Floating Bubble** | Mount your phone on the handlebar and use the **floating bubble** to trigger full-screen TFT resolution on demand—keeping the phone display either **active as a secondary screen** or **blacked out** to save battery and avoid glare. |
-| **Floating Control Bubble & Quick App Switcher** | Switch between your favorite navigation, music, or utility apps while riding without digging through standard Android menus or breaking the mirroring stream. |
+| **Floating Control Bubble & Quick App Switcher** | Switch between your favorite navigation apps without digging through standard Android menus or breaking the mirroring stream. |
 | **Automatic App Cleanup (Optional via Shizuku)** | Optionally closes background navigation apps when a session ends or switches, preventing lingering GPS battery drain and background conflicts. |
 | **Built-in OTA Updates** | Check for and install new **MotoSyn** GitHub releases directly from the app settings—no manual browser downloads required after initial setup. |
 
