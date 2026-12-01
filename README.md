@@ -94,7 +94,7 @@ Instead of reinventing the wheel or relying on fragile Android Auto workarounds,
 
 ---
 
-<div align="center">
+<div align="justify">
 
 <sub>
 <strong>Disclaimer:</strong> <strong>MotoSyn</strong> is an independent project crafted by a rider for riders. It is not affiliated with, endorsed by, or officially connected to Voge, Carbit, EasyConnection, or any other brands, trademarks, or protocols referenced in this repository. All product and company names remain the property of their respective owners.
