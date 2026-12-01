@@ -29,7 +29,7 @@
 
 There are already plenty of great navigation and touring apps on Android. **MotoSyn** was born from a simple, rider-first idea: **keep the apps you already trust, and make them work seamlessly on your bike's TFT display.**
 
-Instead of reinventing the wheel or relying on fragile Android Auto workarounds, **MotoSyn** delivers **boosted screen mirroring** over **Carbit / EasyConnection**—automatically projecting your favorite navigation app onto your motorcycle's dashboard in **true full-screen**. To eliminate black bars and stretched layouts, **MotoSyn dynamically switches your phone's display resolution to match the TFT's exact aspect ratio** during the session and **automatically restores your original phone resolution** as soon as you disconnect.
+Instead of reinventing the wheel or relying on fragile Android Auto workarounds, **MotoSyn** delivers **boosted screen mirroring** over **Carbit / EasyConnection**—automatically projecting your favorite navigation app onto your motorcycle's dashboard in **true full-screen**. To eliminate black bars and stretched layouts, **MotoSyn dynamically switches your phone's display resolution to match the TFT's exact aspect ratio** during the session and **automatically restores your original phone resolution** as soon as you pick up your phone.
 
 * **Your Favorite Apps, Uncompromised:** Run Google Maps, Mappy, Kurviger, Calimoto, or any preferred Android navigation app directly on your bike's screen without restricted interfaces.
 * **No Android Auto Required:** Purpose-built for motorcycle TFTs using Carbit / EasyConnection protocols—no dongles, no emulators, no broken head-unit hacks.
