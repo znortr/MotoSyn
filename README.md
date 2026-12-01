@@ -3,8 +3,6 @@
 <img src="assets/motosyn_logo_lgh.png" alt="MotoSyn Logo" width="220" />
 
 
-# MotoSyn
-
 ### **Turn Your Motorcycle TFT into a True Smart Cockpit.**
 *Next-generation Android advanced mirroring for your motorcycle TFT — full-screen Carbit / EasyConnection projection, rock-solid connection stability, and intelligent riding features.*
 
