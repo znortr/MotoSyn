@@ -54,6 +54,20 @@
 
 ---
 
+## Why MotoBit?
+
+> *"You don't need another proprietary navigation system—and you shouldn't have to fight to force Android Auto onto a motorcycle TFT that wasn't built for it."*
+
+There are already plenty of great navigation and touring apps on Android. **MotoBit** was born from a simple, rider-first idea: **keep the apps you already trust, and make them work seamlessly on your bike's TFT display.**
+
+Instead of reinventing the wheel or relying on fragile Android Auto workarounds, **MotoBit** delivers **boosted screen mirroring** over **Carbit / EasyConnection**—automatically projecting your favorite navigation app onto your motorcycle's dashboard in **true full-screen**, with a fast, stable, zero-hassle connection every time you turn the key.
+
+* **Your Favorite Apps, Uncompromised:** Run Google Maps, Mappy, Kurviger, Calimoto, or any preferred Android navigation app directly on your bike's screen without restricted interfaces.
+* **No Android Auto Required:** Purpose-built for motorcycle TFTs using Carbit / EasyConnection protocols—no dongles, no emulators, no broken head-unit hacks.
+* **Mirroring, Boosted:** Automatic connection handling, smart full-screen resolution adaptation, and riding-focused utilities that turn basic screen casting into a true cockpit experience.
+
+
+---
 <div align="center">
 
 <sub>
