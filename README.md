@@ -89,7 +89,7 @@ Instead of reinventing the wheel or relying on fragile Android Auto workarounds,
 
 | Motorcycle | Status | Notes |
 | :--- | :---: | :--- |
-| **Voge DS800X Rally** | ✅ Verified | Primary development & daily road-testing bike; full-screen mirroring, resolution adaptation, and auto-reconnect validated. |
+| **Voge DS800X Rally** | ✅ Work | Primary development & daily road-testing bike; full-screen mirroring, resolution adaptation, clock, and auto-reconnect validated. |
 | *Other Carbit / EasyConnection TFT Bikes* | 🧪 Testers Needed | Compatibility untested — looking for community feedback and real-world road tests. |
 
 ---
