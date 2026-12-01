@@ -17,7 +17,7 @@
 ---
 > [!WARNING]
 > **Active Beta Release — Compatibility Notice**  
-> **MotoSyn** is currently in active **Alpha** development. All mirroring, resolution adaptation, and connection stability pipelines have been developed and validated on the **Voge DS800X Rally**. Compatibility and behavior on TFT displays from other motorcycle manufacturers are not guaranteed yet and remain to be tested.
+> **MotoSyn** is currently in active **BETA** development. All mirroring, resolution adaptation, and connection stability pipelines have been developed and validated on the **Voge DS800X Rally**. Compatibility and behavior on TFT displays from other motorcycle manufacturers are not guaranteed yet and remain to be tested.
 
 
 ---
