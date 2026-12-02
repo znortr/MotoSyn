@@ -63,7 +63,7 @@ Make sure you have all of these:
 | 📱 | A phone with **Android 14 or newer** | MotoSyn only works on Android 14+. Check in *Settings → About phone → Android version*. |
 | 🏍️ | A motorcycle with a **Carbit / EasyConnection TFT screen** | This is the screen MotoSyn projects onto. |
 | 🧩 | **Shizuku** app installed | A small free helper app that lets MotoSyn change your phone's screen resolution. It's set up once and then mostly forgotten. |
-| 🌐 | An internet & **Wi-Fi connection** | Internet to download the app and updates, plus **Wi-Fi** for the one-time Shizuku Wireless Debugging pairing. |
+| 🌐 | An internet & **temporary Wi-Fi connection** | Internet to download the app and updates, plus **Wi-Fi only once** during initial Shizuku pairing (not needed while riding). |
 
 > [!IMPORTANT]
 > **Why Shizuku?** Android does not allow normal apps to change the screen resolution for security reasons. Shizuku is a well-known, open-source helper that grants this permission **without rooting your phone**. MotoSyn uses it only for: (1) **changing/restoring the screen resolution**, and (2) optionally **closing background apps** to avoid navigation conflicts.
@@ -174,6 +174,11 @@ Shizuku is a small helper app that lets MotoSyn change your phone's screen size.
 
 > **Need more help?** The same step-by-step guide is inside MotoSyn: **Settings → Shizuku & Setup → SHIZUKU Instructions**. You can also find many video tutorials on YouTube by searching *"Shizuku wireless debugging setup"*.
 
+> **Do I need Wi-Fi while riding? (How Shizuku & Wi-Fi work)**
+> * **Wi-Fi is required ONLY during setup:** Android requires a Wi-Fi connection to pair and start Shizuku via *Wireless debugging*. Once you tap **Prepare** in MotoSyn and see **Ready**, you can **disconnect from Wi-Fi immediately**—you do not need Wi-Fi on the road.
+> * **Screen resolution works completely offline:** Once the one-time setup is done, MotoSyn changes and restores your screen resolution on mobile data or offline, even if Shizuku stops or you reboot your phone.
+> * **When you might need Wi-Fi again:** Only if you use the optional **"Close apps"** feature and your phone reboots (Android stops Shizuku on reboot; to restart it via *Wireless debugging*, briefly connect to any Wi-Fi network or another phone's hotspot and tap **Start** in Shizuku).
+
 <details>
 <summary><strong>SHIZUKU instructions (click to expand)</strong></summary>
 
@@ -201,6 +206,8 @@ Shizuku is a small helper app that lets MotoSyn change your phone's screen size.
 > **Xiaomi / POCO:** if the Shizuku notification doesn't show the code, go to *Settings → Notifications → Shizuku* and change the style from *"Notification shade"* to *"Android"*.
 >
 > **Xiaomi / Redmi / POCO / HyperOS:** to allow automatic app closing via Shizuku, enable **"USB debugging (Security settings)"** in Developer Options.
+
+
 
 #### Troubleshooting
 
