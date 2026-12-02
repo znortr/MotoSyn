@@ -64,7 +64,7 @@ Make sure you have all of these:
 | 📱 | A phone with **Android 14 or newer** | MotoSyn only works on Android 14+. Check in *Settings → About phone → Android version*. |
 | 🏍️ | A motorcycle with a **Carbit / EasyConnection TFT screen** | This is the screen MotoSyn projects onto. |
 | 🧩 | **Shizuku** app installed | A small free helper app that lets MotoSyn change your phone's screen resolution. It's set up once and then mostly forgotten. |
-| 🌐 | An internet connection | To download the app and the updates. |
+| 🌐 | An internet & **Wi-Fi connection** | Internet to download the app and updates, plus **Wi-Fi** for the one-time Shizuku Wireless Debugging pairing. |
 
 > [!IMPORTANT]
 > **Why Shizuku?** Android does not allow normal apps to change the screen resolution for security reasons. Shizuku is a well-known, open-source helper that grants this permission **without rooting your phone**. MotoSyn uses it only for: (1) **changing/restoring the screen resolution**, and (2) optionally **closing background apps** to avoid navigation conflicts.
@@ -79,13 +79,13 @@ Make sure you have all of these:
 | **Standby & auto-resume** | Turn off the bike for fuel or coffee: MotoSyn waits (timeout you can set) and **reconnects automatically** when you turn the key back on. |
 | **Two ways to connect** | Tap the big button inside MotoSyn, **or** connect directly from your navigation app. |
 | **Start mirroring** | One tap + confirm the **Android security prompt** (required by Android). |
-| **Smart full-screen fit** | MotoSyn adapts the image to your TFT's exact shape — **no black bars, no stretching**. Your phone's resolution is **restored automatically** when you pick up the phone, tap the floating bubble, or press the power button. |
+| **Smart full-screen fit** | MotoSyn **automatically reads the screen dimensions reported by your TFT** and adapts the image to fit — **no manual measurements needed, no black bars, no stretching**. Your phone's resolution is **restored automatically** when you pick up the phone, tap the floating bubble, or press the power button. |
 | **Custom motorcycle name** | Give your bike a name (e.g. `NATASHA`) in *Settings → Motorcycle*. |
-| **Maintenance reminders** | Get notified about **insurance, tax, service, tire checks** — so you never forget. |
-| **Pocket Mode** | Phone in your jacket pocket: MotoSyn uses the **proximity sensor to turn the screen off**, saving battery and avoiding accidental touches. |
+| **Maintenance reminders** | Get notified about **insurance, road tax, and technical inspection** — so you never forget. |
+| **Pocket Mode** | Phone in your jacket pocket: MotoSyn uses the **proximity sensor to automatically switch to full-screen TFT resolution and turn the phone's screen off**, saving battery and preventing accidental touches. |
 | **Handlebar Mode + floating bubble** | Phone on the handlebar: use the **floating bubble** to switch to full-screen on demand, keeping the phone screen on or off as you prefer. |
 | **Quick app switcher** | Jump between your navigation apps **without breaking the mirroring**. |
-| **Optional app cleanup (via Shizuku)** | Closes background navigation apps when a session ends, to save battery and avoid conflicts. |
+| **Optional app cleanup (via Shizuku)** | When you switch to another navigation app from the home screen, MotoSyn **automatically closes the previous one** (e.g., opening OsmAnd closes Google Maps) to save battery and prevent navigation conflicts if you forget to close it. |
 | **Built-in updates** | Check and install new MotoSyn versions **directly from the app** — no manual downloads. |
 
 ---
@@ -93,13 +93,13 @@ Make sure you have all of these:
 ## Installation (5 simple steps)
 
 > [!IMPORTANT]
-> Download the latest APK from **[MotoSyn Releases](https://github.com/znortr/MotoSyn/releases)** and follow the steps below.
+> Download the latest APK from **[MotoSyn Latest Release](https://github.com/znortr/MotoSyn/releases/latest)** and follow the steps below.
 
 **Step 1 — Check your Android version**
 Go to *Settings → About phone* and make sure it says **Android 14** or newer.
 
 **Step 2 — Download the app**
-Open **[https://github.com/znortr/MotoSyn/releases](https://github.com/znortr/MotoSyn/releases)** on your phone and download the latest `.apk` file.
+Open **[MotoSyn Latest Release](https://github.com/znortr/MotoSyn/releases/latest)** on your phone and download the latest `.apk` file under *Assets*.
 
 **Step 3 — Allow installation**
 Android will warn you that the app comes from outside the Play Store. Tap **Settings** in the warning, enable **Allow from this source**, then confirm the security prompt. *(This is normal for apps not distributed through the Play Store.)*
@@ -187,7 +187,7 @@ Shizuku is a small helper app that lets MotoSyn change your phone's screen size.
 
 1. Install **Shizuku** from the Google Play Store.
 2. **Turn on Developer Options:** go to *Settings → About phone* and tap **Build number** 7 times, until you see *"You are now a developer"*. If nothing appears, tap a few more times.
-3. **Connect to a Wi-Fi network.**
+3. **Connect to a Wi-Fi network** *(required by Android — Wireless Debugging will not work on mobile data alone)*.
 4. Open **Shizuku** and choose **Pairing** under *"Start via Wireless debugging"*. A page opens with a button to open **Developer options** → tap **Wireless debugging** to open its page. *(Turning on the outer switch is not enough — you must open the page.)*
 5. **Pair:** tap **Pair device with pairing code**, type the numeric code shown in the Shizuku notification, and confirm.
 6. **Start Shizuku:** go back to Shizuku and tap **Start**. Wait until it says the service is running (the window closes by itself). Done — Shizuku is active.
@@ -205,7 +205,7 @@ Shizuku is a small helper app that lets MotoSyn change your phone's screen size.
 
 #### Troubleshooting
 
-- **Shizuku doesn't start:** repeat step 4 (pair with code), then step 5.
+- **Shizuku doesn't start:** repeat steps 4–5 (pair with code), then step 6.
 - **Permissions say "Start Shizuku first":** open Shizuku, tap **Start**, come back.
 - **Resolution is not applied:** open Shizuku → **Start** → then in Permissions tap **Prepare now**.
 - **You changed phone or cleared MotoSyn data:** do everything again from the start.
@@ -231,6 +231,7 @@ Shizuku is a small helper app that lets MotoSyn change your phone's screen size.
 | Problem | Quick fix |
 | :--- | :--- |
 | Can't install the app (greyed-out button) | Check work profiles, company (MDM) policies, or restricted settings. Re-download the APK. |
+| Screen resolution looks stuck or wrong | Press your phone's **power button** (screen off, then back on) — native resolution is restored immediately. |
 | Shizuku won't start | Repeat the pairing-with-code step, then tap **Start**. |
 | Resolution doesn't change | Open Shizuku → **Start** → in Permissions tap **Prepare now**. |
 | Stopped working after a restart | Restart the Shizuku service (usually no need to re-pair). |
@@ -242,5 +243,5 @@ Shizuku is a small helper app that lets MotoSyn change your phone's screen size.
 ## Disclaimer
 
 <sub>
-<strong>Disclaimer:</strong> <strong>MotoSyn</strong> is an independent project made by a rider for riders. It is not affiliated with, endorsed by, or officially connected to Voge, Carbit, EasyConnection, or any other brand, trademark, or protocol mentioned in this repository. All product and company names remain the property of their respective owners.
+<strong>MotoSyn</strong> is an independent project made by a rider for riders. It is not affiliated with, endorsed by, or officially connected to Voge, Carbit, EasyConnection, or any other brand, trademark, or protocol mentioned in this repository. All product and company names remain the property of their respective owners.
 </sub>
