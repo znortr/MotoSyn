@@ -2,18 +2,19 @@
 
 <img src="assets/motosyn_logo_lgh.png" alt="MotoSyn Logo" width="220" />
 
+# MotoSyn
 
-### **Turn Your Motorcycle TFT into a True Smart Cockpit.**
-*Next-generation Android advanced mirroring for your motorcycle TFT — full-screen Carbit / EasyConnection projection, rock-solid connection stability, and intelligent riding features.*
+### Turn your motorcycle TFT into a true smart cockpit.
+
+*Next-generation Android mirroring for your motorcycle TFT — full-screen Carbit / EasyConnection projection, rock-solid connection, and smart riding features.*
 
 <p>
   <img src="https://img.shields.io/badge/Platform-Android%2014%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform Android 14+" />
   <img src="https://img.shields.io/badge/Protocol-Carbit%20%2F%20EasyConnection-0078D4?style=for-the-badge" alt="Protocol Carbit / EasyConnection" />
   <img src="https://img.shields.io/badge/Connection-Ultra--Stable%20Mirroring-10B981?style=for-the-badge" alt="Connection Ultra-Stable Mirroring" />
-   <!--<img src="https://img.shields.io/github/v/release/znortr/MotoSyn?style=for-the-badge&label=Latest%20Release&color=111827" alt="Latest Release" /> -->
   <a href="https://github.com/znortr/MotoSyn/releases/latest">
-  <img src="https://img.shields.io/github/v/release/znortr/MotoSyn?style=for-the-badge&label=Latest%20Release&color=111827" alt="Latest Release" />
-</a>
+    <img src="https://img.shields.io/github/v/release/znortr/MotoSyn?style=for-the-badge&label=Latest%20Release&color=111827" alt="Latest Release" />
+  </a>
 </p>
 
 </div>
@@ -21,172 +22,225 @@
 ---
 
 > [!WARNING]
-> **Active Beta Release — Compatibility Notice**  
-> **MotoSyn** is currently in active pre-release development. All mirroring, resolution adaptation, and connection stability pipelines have been developed and validated on the **Voge DS800X Rally**. Compatibility and behavior on TFT displays from other motorcycle manufacturers are not guaranteed yet and remain to be tested.
+> **Beta version — compatibility notice**
+> **MotoSyn** is still in development. Everything has been built and tested on the **Voge DS800X Rally**. It may **not work** on TFT screens from other motorcycle brands yet. We are actively looking for testers (see [Tested motorcycles](#tested-motorcycles--we-need-testers)).
 
 ---
 
-## Why MotoSyn?
+## Table of contents
 
-> *"You don't need another proprietary navigation system—and you shouldn't have to fight to force Android Auto onto a motorcycle TFT that wasn't built for it."*
-
-There are already plenty of great navigation and touring apps on Android. **MotoSyn** was born from a simple, rider-first idea: **keep the apps you already trust, and make them work seamlessly on your bike's TFT display.**
-
-Instead of reinventing the wheel or relying on fragile Android Auto workarounds, **MotoSyn** delivers **boosted screen mirroring** over **Carbit / EasyConnection**—automatically projecting your favorite navigation app onto your motorcycle's dashboard in **true full-screen**. To eliminate black bars and stretched layouts, **MotoSyn dynamically switches your phone's display resolution to match the TFT's exact aspect ratio** during the session and **automatically restores your original phone resolution** as soon as you pick up your phone.
-
-* **Your Favorite Apps, Uncompromised:** Run Google Maps, Mappy, Kurviger, Calimoto, or any preferred Android navigation app directly on your bike's screen without restricted interfaces.
-* **No Android Auto Required:** Purpose-built for motorcycle TFTs using Carbit / EasyConnection protocols—no dongles, no emulators, no broken head-unit hacks.
-* **Mirroring, Boosted:** Automatic connection handling, smart full-screen resolution adaptation with automatic restoration, and riding-focused utilities that turn basic screen casting into a true cockpit experience.
+- [What is MotoSyn? (in plain words)](#what-is-motosyn-in-plain-words)
+- [What you need before starting](#what-you-need-before-starting)
+- [Features at a glance](#features-at-a-glance)
+- [Installation (5 simple steps)](#installation-5-simple-steps)
+- [First-time setup](#first-time-setup)
+- [Setting up Shizuku (needed for full-screen)](#setting-up-shizuku-needed-for-full-screen)
+- [Tested motorcycles & we need testers](#tested-motorcycles--we-need-testers)
+- [Quick troubleshooting](#quick-troubleshooting)
+- [Disclaimer](#disclaimer)
 
 ---
 
-## Key Features & Riding Modes
+## What is MotoSyn? (in plain words)
 
-| Feature | How It Works on the Road |
+**MotoSyn shows your phone's navigation app on your motorcycle's dashboard screen — full screen, no black bars.**
+
+You already have great navigation apps on your phone (Google Maps, Kurviger, Calimoto, Mappy…). MotoSyn **does not replace them**: it simply **projects them onto your bike's TFT display**, exactly as they appear on your phone, but adapted to fit the screen perfectly.
+
+**How it works, in one sentence:** MotoSyn connects to your motorcycle's TFT using the same protocol the bike already supports (**Carbit / EasyConnection**), mirrors your phone screen, and **temporarily adjusts your phone's resolution** so the image fills the TFT without stretching. As soon as you pick up your phone, the original resolution comes back automatically.
+
+**Why not Android Auto?** Because motorcycle TFTs are not built for it, and forcing it usually requires dongles, emulators, or fragile tricks. MotoSyn is built specifically for the Carbit / EasyConnection protocol — **no dongles, no hacks**.
+
+> **New to all this?** You don't need to understand the technical details. Just follow the [installation steps](#installation-5-simple-steps) and the [first-time setup](#first-time-setup). If something is unclear, open an **Issue** — we're happy to help.
+
+---
+
+## What you need before starting
+
+Make sure you have all of these:
+
+| ✅ | What you need | Why |
+| :---: | :--- | :--- |
+| 📱 | A phone with **Android 14 or newer** | MotoSyn only works on Android 14+. Check in *Settings → About phone → Android version*. |
+| 🏍️ | A motorcycle with a **Carbit / EasyConnection TFT screen** | This is the screen MotoSyn projects onto. |
+| 🧩 | **Shizuku** app installed | A small free helper app that lets MotoSyn change your phone's screen resolution. It's set up once and then mostly forgotten. |
+| 🌐 | An internet connection | To download the app and the updates. |
+
+> [!IMPORTANT]
+> **Why Shizuku?** Android does not allow normal apps to change the screen resolution for security reasons. Shizuku is a well-known, open-source helper that grants this permission **without rooting your phone**. MotoSyn uses it only for: (1) **changing/restoring the screen resolution**, and (2) optionally **closing background apps** to avoid navigation conflicts.
+
+---
+
+## Features at a glance
+
+| Feature | What it does for you |
 | :--- | :--- |
-| **Ultra-Stable Connection & 1s Watchdog** | Stress-tested for hours of continuous riding without spontaneous drops. If an unexpected disconnection ever occurs, an active **connection watchdog automatically reconnects the TFT within 1 second** and resumes mirroring right where you left off. |
-| **Standby & Auto-Resume (Fuel & Coffee Stops)** | Leave **MotoSyn** running when you turn off the ignition for refueling or a quick coffee break—with a **configurable standby timeout** in Settings. Turn the key back on within the set window and it **automatically reconnects and resumes right where you left off**. |
-| **Dual Connection Workflow** | Connect to your bike in two effortless ways: tap the **large multi-function button** inside MotoSyn, or **connect directly from the navigation app** you want to use. |
-| **Start Mirroring (Android Consent)** | Start screen mirroring with a single tap and confirm the **Android system consent prompt** (required by Android security policies) in the confirmation dialog. |
-| **Smart TFT Resolution & Custom Detail Level** | Automatically adapts output resolution to the exact dimensions reported by your motorcycle's TFT, with a **customizable detail/scaling slider** in Settings—and **automatically restores** your phone's native resolution as soon as you **pick up your phone**, tap the **floating bubble**, or press the **power button**. |
-| **Custom Motorcycle Name** | Personalize your bike's name in **Settings → Motorcycle** (e.g., `NATASHA`) so your paired HUD and motorcycle profile are immediately recognizable at a glance. |
-| **Maintenance & Expiration Reminders** | Track important motorcycle deadlines—such as **insurance, tax/registration, service, or tire checks**—and get **notifications** so nothing catches you off guard. |
-| **Pocket Mode (Proximity Auto-Dimming)** | Drop your phone in your jacket pocket and ride: MotoSyn automatically applies the TFT full-screen resolution and uses the **proximity sensor to black out the screen**, saving battery and preventing accidental touches. |
-| **Handlebar Mode & Floating Bubble** | Mount your phone on the handlebar and use the **floating bubble** to trigger full-screen TFT resolution on demand—keeping the phone display either **active as a secondary screen** or **blacked out** to save battery and avoid glare. |
-| **Floating Control Bubble & Quick App Switcher** | Switch between your favorite navigation apps without digging through standard Android menus or breaking the mirroring stream. |
-| **Automatic App Cleanup (Optional via Shizuku)** | Optionally closes background navigation apps when a session ends or switches, preventing lingering GPS battery drain and background conflicts. |
-| **Built-in OTA Updates** | Check for and install new **MotoSyn** GitHub releases directly from the app settings—no manual browser downloads required after initial setup. |
+| **Rock-solid connection** | If the connection ever drops, MotoSyn **reconnects automatically within 1 second**. |
+| **Standby & auto-resume** | Turn off the bike for fuel or coffee: MotoSyn waits (timeout you can set) and **reconnects automatically** when you turn the key back on. |
+| **Two ways to connect** | Tap the big button inside MotoSyn, **or** connect directly from your navigation app. |
+| **Start mirroring** | One tap + confirm the **Android security prompt** (required by Android). |
+| **Smart full-screen fit** | MotoSyn adapts the image to your TFT's exact shape — **no black bars, no stretching**. Your phone's resolution is **restored automatically** when you pick up the phone, tap the floating bubble, or press the power button. |
+| **Custom motorcycle name** | Give your bike a name (e.g. `NATASHA`) in *Settings → Motorcycle*. |
+| **Maintenance reminders** | Get notified about **insurance, tax, service, tire checks** — so you never forget. |
+| **Pocket Mode** | Phone in your jacket pocket: MotoSyn uses the **proximity sensor to turn the screen off**, saving battery and avoiding accidental touches. |
+| **Handlebar Mode + floating bubble** | Phone on the handlebar: use the **floating bubble** to switch to full-screen on demand, keeping the phone screen on or off as you prefer. |
+| **Quick app switcher** | Jump between your navigation apps **without breaking the mirroring**. |
+| **Optional app cleanup (via Shizuku)** | Closes background navigation apps when a session ends, to save battery and avoid conflicts. |
+| **Built-in updates** | Check and install new MotoSyn versions **directly from the app** — no manual downloads. |
 
 ---
 
-## Installation
+## Installation (5 simple steps)
 
 > [!IMPORTANT]
-> **Download & Install (Android 14+ Required):** **MotoSyn** requires **Android 14 (API 34) or higher**. Grab the latest APK release directly from **[MotoSyn Releases](https://github.com/znortr/MotoSyn/releases)** and follow the installation steps below.
+> Download the latest APK from **[MotoSyn Releases](https://github.com/znortr/MotoSyn/releases)** and follow the steps below.
 
-> [!IMPORTANT]
-> **Shizuku Integration Required for Advanced Features:** **MotoSyn** relies on **[Shizuku](https://shizuku.rikka.app/)** to unlock system-level capabilities without root—specifically **automatic screen resolution adaptation & restoration** for true full-screen TFT mirroring and **optional background app force-closing** to prevent navigation conflicts while riding.
->
-> After installing **MotoSyn**, install and pair **Shizuku** from the Google Play Store using the in-app **SHIZUKU Instructions** guide.
+**Step 1 — Check your Android version**
+Go to *Settings → About phone* and make sure it says **Android 14** or newer.
 
-### How to Install on Android 14+
+**Step 2 — Download the app**
+Open **[https://github.com/znortr/MotoSyn/releases](https://github.com/znortr/MotoSyn/releases)** on your phone and download the latest `.apk` file.
 
-1. **Verify Your Android Version:** Make sure your smartphone is running **Android 14 or newer**.
-2. **Download the APK:** Open **[https://github.com/znortr/MotoSyn/releases](https://github.com/znortr/MotoSyn/releases)** on your Android device and download the latest `.apk` file from the release assets.
-3. **Allow Sideloading & Security Prompts:** When launching the APK, Android 14+ enforces strict sideloading checks. Tap **Settings** in the prompt to enable **Allow from this source** for your browser or file manager, then review and confirm the security prompt for non-Play Store / pre-release apps.
-4. **Install MotoSyn:** Return to the installer prompt, tap **Install**, and wait for the setup to finish before opening the app.
-5. **Install & Configure Shizuku:** Download **Shizuku** from the Google Play Store, pair it via **Wireless debugging**, and follow **Settings → Shizuku & Setup → SHIZUKU Instructions** inside **MotoSyn** to authorize resolution switching (and optionally enable background app closing).
+**Step 3 — Allow installation**
+Android will warn you that the app comes from outside the Play Store. Tap **Settings** in the warning, enable **Allow from this source**, then confirm the security prompt. *(This is normal for apps not distributed through the Play Store.)*
+
+**Step 4 — Install MotoSyn**
+Go back to the installer, tap **Install**, and wait for it to finish. Then open the app.
+
+**Step 5 — Install and set up Shizuku**
+Download **Shizuku** from the Google Play Store, pair it via **Wireless debugging**, and follow **Settings → Shizuku & Setup → SHIZUKU Instructions** inside MotoSyn. *(Full walkthrough in the [Shizuku section](#setting-up-shizuku-needed-for-full-screen).)*
 
 <details>
-<summary><strong>Troubleshooting Sideloading & First Launch</strong></summary>
+<summary><strong>Installation problems? Click here</strong></summary>
 
-* **Option greyed out or blocked on Android 14+:** Check that no work profile, MDM policy, or restricted settings lock is blocking unknown sources, and confirm the APK downloaded completely without corruption.
-* **Xiaomi / POCO / HyperOS devices:** If **Shizuku** permissions or background app closing fail after pairing, make sure **USB debugging (Security settings)** is enabled in Developer Options and notifications are allowed for **Shizuku**.
+- **"Install" button greyed out on Android 14+:** check that no work profile, company policy (MDM), or restricted setting is blocking unknown sources. Also make sure the APK downloaded completely.
+- **Xiaomi / POCO / HyperOS:** if Shizuku permissions or background app closing don't work after pairing, enable **USB debugging (Security settings)** in Developer Options, and allow notifications for **Shizuku**.
 
 </details>
 
 ---
 
-## First-Time Setup
+## First-time setup
 
-You've installed **MotoSyn** and **Shizuku**—now what? Follow these steps to pair your motorcycle's TFT display, add your favorite navigation apps, and grant the required Android permissions.
+You installed MotoSyn and Shizuku — now let's connect your bike and add your apps. **Three easy parts.**
 
-### 1. Pair Your Motorcycle TFT
-1. Turn on your motorcycle's ignition so the TFT display is active, then open **MotoSyn** and tap the large **`MOTORCYCLE`** multi-function button to scan the pairing QR code shown on your bike's screen. Once scanned, your motorcycle's HUD/display identifier will appear on the home screen.
+### Part 1 — Pair your motorcycle's TFT
 
-   <p>
-     <img src="assets/addmoto.jpg" alt="Scan motorcycle TFT QR code" width="220" />
-     <img src="assets/motoscreen.jpg" alt="Motorcycle HUD paired on home screen" width="220" />
-   </p>
-
-2. *(Optional)* Give your bike a custom name: go to **Settings → Motorcycle**, tap the **pencil icon** in the top-right corner, enter a name (e.g., `NATASHA`), and tap **Save**.
+1. **Turn on the bike's ignition** so the TFT screen is on.
+2. Open **MotoSyn** and tap the big **`MOTORCYCLE`** button.
+3. **Scan the QR code** shown on your bike's screen.
+4. Done: your bike's name/ID now appears on the MotoSyn home screen.
 
    <p>
-     <img src="assets/motoedit.jpg" alt="Tap pencil icon to rename motorcycle" width="180" />
-     <img src="assets/motoedited.jpg" alt="Enter custom motorcycle name" width="180" />
-     <img src="assets/homenewname.jpg" alt="Home screen showing renamed motorcycle" width="180" />
+     <img src="assets/addmoto.jpg" alt="Scan the TFT QR code" width="220" />
+     <img src="assets/motoscreen.jpg" alt="Bike paired on the home screen" width="220" />
    </p>
+
+**Optional — give your bike a name:**
+*Settings → Motorcycle* → tap the **pencil icon** (top right) → type a name (e.g. `NATASHA`) → **Save**.
+
+   <p>
+     <img src="assets/motoedit.jpg" alt="Tap the pencil icon" width="180" />
+     <img src="assets/motoedited.jpg" alt="Type the custom name" width="180" />
+     <img src="assets/homenewname.jpg" alt="Home screen with the new name" width="180" />
+   </p>
+
+### Part 2 — Add your navigation apps
+
+1. On the MotoSyn home screen, tap **`Add App`**.
+2. Select the apps you want on the TFT (e.g. **Google Maps**, **Kurviger**, **Calimoto**, **Mappy** — add as many as you like).
+3. Tap **`Done`**.
+
+   <p>
+     <img src="assets/addapp.jpg" alt="Select apps" width="220" />
+     <img src="assets/homeapp.jpg" alt="Apps on the home screen" width="220" />
+   </p>
+
+### Part 3 — Connect and grant permissions
+
+1. **Tap to connect** your motorcycle. *(If the TFT is off, MotoSyn stays in standby and connects automatically when you turn the bike on.)*
+2. On the **first connection**, MotoSyn will tell you that some permissions are missing. Tap **`Open Permission Settings`**.
+
+   <img src="assets/nopermit.jpg" alt="Missing permissions prompt" width="220" />
+
+3. **Turn on all the listed permissions** in the MotoSyn permission manager.
+
+> **Why does Android send me to another screen?** Some permissions (like *Display over other apps*, *Modify system settings*, *Notification access*) are protected by Android and **cannot be switched on inside the app**. Tapping the switch opens the correct Android settings page: turn it on there, then press **Back** to return to MotoSyn. This is normal Android behaviour, not a bug.
 
 ---
 
-### 2. Add Your Navigation & Riding Apps
-1. On the MotoSyn home screen, tap **`Add App`** to open the app picker dialog.
-2. Select the apps you want to use on your TFT (e.g., **Google Maps**, **Kurviger**, **Calimoto**, **Mappy**—you can add as many as you like), then tap **`Done`**.
+## Setting up Shizuku (needed for full-screen)
 
-   <p>
-     <img src="assets/addapp.jpg" alt="Select apps in the Add App dialog" width="220" />
-     <img src="assets/homeapp.jpg" alt="Added apps shown on MotoSyn home screen" width="220" />
-   </p>
+Shizuku is a small helper app that lets MotoSyn change your phone's screen size. **You set it up once** — after that, for resolution changes alone, you don't need to keep it running.
 
----
-
-### 3. Connect & Grant Required Permissions
-1. Tap to connect your motorcycle (even if the TFT is currently off, MotoSyn will stay in standby and connect automatically as soon as the bike powers on).
-2. On your first connection, MotoSyn will notify you that required permissions have not been granted yet. Tap **`Open Permission Settings`**.
-
-   <img src="assets/nopermit.jpg" alt="Missing permissions prompt in MotoSyn" width="220" />
-
-3. Enable all listed permissions in the MotoSyn permission manager.
-   > **Note on Android Security:** Due to Android system security restrictions, special permissions (such as Display Over Other Apps, Modify System Settings, or Notification Access) cannot be toggled directly inside the app. Tapping those switches will automatically redirect you to the corresponding Android system settings screen—enable the permission there and press **Back** to return to MotoSyn.
-
----
-
-### 4. Configure & Authorize Shizuku (Required for Full-Screen Resolution)
-MotoSyn needs a small helper to change the screen size. You do it once: after that it is no longer needed for resolution alone.
-
-> **Need extra help?** You can also find these step-by-step instructions directly inside **MotoSyn** (**Settings → Shizuku & Setup → SHIZUKU Instructions**), as well as plenty of detailed video tutorials on **YouTube** by searching for *"Shizuku wireless debugging setup"*.
+> **Need more help?** The same step-by-step guide is inside MotoSyn: **Settings → Shizuku & Setup → SHIZUKU Instructions**. You can also find many video tutorials on YouTube by searching *"Shizuku wireless debugging setup"*.
 
 <details>
-<summary><strong>SHIZUKU Instructions (Click to expand)</strong></summary>
+<summary><strong>SHIZUKU instructions (click to expand)</strong></summary>
 
-#### What Shizuku is Used For
-1. **Screen resolution change & restore:** Allows MotoSyn to adjust the phone's resolution for full-screen mirroring on the TFT. It is configured the first time and, once the required permissions are granted, it does not need to stay active for resolution alone.
-2. **Force close background apps (optional):** When opening an app included in MotoSyn, it closes background processes of other included apps (useful e.g. with multiple navigation apps) to avoid conflicts or interference. Apps remain in Recents and can be reopened from there if needed.
+#### What Shizuku is used for
 
-#### First Installation
+1. **Change and restore the screen resolution:** lets MotoSyn fit your phone screen perfectly onto the TFT. Set up once, then it doesn't need to stay active for this.
+2. **Optional — close background apps:** when you open one of your navigation apps, MotoSyn can close the other navigation apps running in the background, to avoid conflicts. Closed apps stay in *Recents* and can be reopened.
+
+#### First installation (once only)
+
 1. Install **Shizuku** from the Google Play Store.
-2. Turn on **Developer options**: open **Settings → About phone** (or *About device*) and tap 7 times on **Build number** (or *Version number*, depending on phone) until *"You are now a developer"* appears. If it does not appear, repeat tapping sequence.
-3. Make sure you are connected to a **Wi-Fi network**.
-4. Open **Shizuku** (from MotoSyn or app drawer) and choose **Pairing** under *"Start via Wireless debugging"*: a page opens with a button to open **Developer options** → tap **Wireless debugging** to open its page (turning on the outer switch is not enough).
-5. **Pair:** on the Wireless debugging page tap **Pair device with pairing code**, enter the numeric code in the Shizuku notification and confirm.
-6. **Start Shizuku:** return to **Shizuku** and tap **Start**. Wait until the window shows the service is started (upon completion the window closes by itself). Shizuku is now installed and active.
+2. **Turn on Developer Options:** go to *Settings → About phone* and tap **Build number** 7 times, until you see *"You are now a developer"*. If nothing appears, tap a few more times.
+3. **Connect to a Wi-Fi network.**
+4. Open **Shizuku** and choose **Pairing** under *"Start via Wireless debugging"*. A page opens with a button to open **Developer options** → tap **Wireless debugging** to open its page. *(Turning on the outer switch is not enough — you must open the page.)*
+5. **Pair:** tap **Pair device with pairing code**, type the numeric code shown in the Shizuku notification, and confirm.
+6. **Start Shizuku:** go back to Shizuku and tap **Start**. Wait until it says the service is running (the window closes by itself). Done — Shizuku is active.
 
-#### MotoSyn Permissions
-1. **Authorize Resolution (recommended/required step for resolution change):** return to MotoSyn **Settings**, open **Shizuku & Setup**, under *"Resolution permissions inclusion"* tap **Prepare** and wait for **Ready**. For resolution alone Shizuku is no longer needed (and you could even uninstall it, but keep it if you want optional services).
-2. **Enable "Close apps" (optional):** requires running Shizuku service; tap switch to turn on.
-   > **Note:** After a phone reboot or Wi-Fi network change, the Shizuku service may stop; in that case just restart the service (normally the pairing code does not need to be repeated—standard Android security behavior without root).
+#### MotoSyn permissions
 
-> **Xiaomi / POCO:** If the Shizuku notification does not show the code, open system **Settings → Notifications → Shizuku** and change the notification style from *"Notification shade"* to *"Android"*.
+1. **Authorize resolution (recommended):** back in MotoSyn → *Settings → Shizuku & Setup* → under *"Resolution permissions inclusion"* tap **Prepare** and wait for **Ready**. For resolution alone, Shizuku is no longer needed (you could even uninstall it — but keep it if you want the optional features).
+2. **Enable "Close apps" (optional):** requires the Shizuku service running. Tap the switch to turn it on.
+
+> **Note:** after a phone restart or a Wi-Fi network change, the Shizuku service may stop. Just restart it — usually you don't need to repeat the pairing code. This is standard Android behaviour without root.
+
+> **Xiaomi / POCO:** if the Shizuku notification doesn't show the code, go to *Settings → Notifications → Shizuku* and change the style from *"Notification shade"* to *"Android"*.
 >
-> **Xiaomi / Redmi / POCO / HyperOS:** To allow automatic app closing via Shizuku, enable **"USB debugging (Security settings)"** in the phone's Developer Options.
+> **Xiaomi / Redmi / POCO / HyperOS:** to allow automatic app closing via Shizuku, enable **"USB debugging (Security settings)"** in Developer Options.
 
 #### Troubleshooting
-* **Shizuku does not start:** repeat step 4 (pair with code), then step 5.
-* **Permissions say Start Shizuku first:** open **Shizuku**, tap **Start** and come back here.
-* **The resolution is not applied:** open **Shizuku**, tap **Start**, then in Permissions tap **Prepare now**.
-* **You changed phone or cleared MotoSyn data:** do everything again from the start.
+
+- **Shizuku doesn't start:** repeat step 4 (pair with code), then step 5.
+- **Permissions say "Start Shizuku first":** open Shizuku, tap **Start**, come back.
+- **Resolution is not applied:** open Shizuku → **Start** → then in Permissions tap **Prepare now**.
+- **You changed phone or cleared MotoSyn data:** do everything again from the start.
 
 </details>
 
 ---
 
-## Tested Motorcycles & Call for Testers
+## Tested motorcycles & we need testers
 
 > [!NOTE]
-> **Looking for Riders & Testers!**  
-> **MotoSyn** is actively seeking riders with **Carbit / EasyConnection-compatible TFT displays** to help test compatibility, validate resolution scaling, and refine the riding experience across different motorcycles. If you test **MotoSyn** on your bike, please open an **Issue** or **Discussion** with your bike model, Android version, and feedback!
+> **Riders wanted!** MotoSyn is looking for riders with **Carbit / EasyConnection-compatible TFT displays** to test compatibility on different bikes. If you try MotoSyn on your motorcycle, please open an **Issue** or **Discussion** with your bike model, Android version, and feedback.
 
 | Motorcycle | Status | Notes |
 | :--- | :---: | :--- |
-| **Voge DS800X Rally** | ✅ Working | Primary development & daily road-testing bike; full-screen mirroring, resolution adaptation, clock, and auto-reconnect validated. |
-| *Other Carbit / EasyConnection TFT Bikes* | 🧪 Testers Needed | Compatibility untested — looking for community feedback and real-world road tests. |
+| **Voge DS800X Rally** | ✅ Working | Development and daily test bike. Full-screen mirroring, resolution adaptation, clock, and auto-reconnect are validated. |
+| *Other Carbit / EasyConnection TFT bikes* | 🧪 Testers needed | Compatibility untested — we need community feedback and real road tests. |
 
 ---
 
-<div align="justify">
+## Quick troubleshooting
+
+| Problem | Quick fix |
+| :--- | :--- |
+| Can't install the app (greyed-out button) | Check work profiles, company (MDM) policies, or restricted settings. Re-download the APK. |
+| Shizuku won't start | Repeat the pairing-with-code step, then tap **Start**. |
+| Resolution doesn't change | Open Shizuku → **Start** → in Permissions tap **Prepare now**. |
+| Stopped working after a restart | Restart the Shizuku service (usually no need to re-pair). |
+| Xiaomi/POCO: no pairing code | *Settings → Notifications → Shizuku* → style *"Android"*. |
+| Xiaomi/POCO: app closing doesn't work | Enable **USB debugging (Security settings)**. |
+
+---
+
+## Disclaimer
 
 <sub>
-<strong>Disclaimer:</strong> <strong>MotoSyn</strong> is an independent project crafted by a rider for riders. It is not affiliated with, endorsed by, or officially connected to Voge, Carbit, EasyConnection, or any other brands, trademarks, or protocols referenced in this repository. All product and company names remain the property of their respective owners.
+<strong>Disclaimer:</strong> <strong>MotoSyn</strong> is an independent project made by a rider for riders. It is not affiliated with, endorsed by, or officially connected to Voge, Carbit, EasyConnection, or any other brand, trademark, or protocol mentioned in this repository. All product and company names remain the property of their respective owners.
 </sub>
-
-</div>
