@@ -61,7 +61,7 @@ Make sure you have all of these:
 | ✅ | What you need | Why |
 | :---: | :--- | :--- |
 | 📱 | A phone with **Android 14 or newer** | MotoSyn only works on Android 14+. Check in *Settings → About phone → Android version*. |
-| 🏍️ | A motorcycle with a **Carbit / EasyConnection TFT screen** | This is the screen MotoSyn projects onto. |
+| 🏍️ | A motorcycle with a **Carbit / EasyConnection TFT screen** | This is the screen MotoSyn projects onto *(widely used by most Chinese motorcycle brands, such as Voge, CFMOTO, QJMotor, Benelli, Zontes, Kove, etc.)*. |
 | 🧩 | **Shizuku** app installed | A small free helper app that lets MotoSyn change your phone's screen resolution. It's set up once and then mostly forgotten. |
 | 🌐 | An internet & **temporary Wi-Fi connection** | Internet to download the app and updates, plus **Wi-Fi only once** during initial Shizuku pairing (not needed while riding). |
 
