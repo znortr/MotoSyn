@@ -84,6 +84,54 @@ Instead of reinventing the wheel or relying on fragile Android Auto workarounds,
 
 ---
 
+## First-Time Setup
+
+You've installed **MotoSyn** and **Shizuku**—now what? Follow these steps to pair your motorcycle's TFT display, add your favorite navigation apps, and grant the required Android permissions.
+
+### 1. Pair Your Motorcycle TFT
+1. Turn on your motorcycle's ignition so the TFT display is active, then open **MotoSyn** and tap the large **`MOTORCYCLE`** multi-function button to scan the pairing QR code shown on your bike's screen. Once scanned, your motorcycle's HUD/display identifier will appear on the home screen.
+
+   <p>
+     <img src="assets/addmoto.jpg" alt="Scan motorcycle TFT QR code" width="220" />
+     <img src="assets/motoscreen.jpg" alt="Motorcycle HUD paired on home screen" width="220" />
+   </p>
+
+2. *(Optional)* Give your bike a custom name: go to **Settings → Motorcycle**, tap the **pencil icon** in the top-right corner, enter a name (e.g., `NATASHA`), and tap **Save**.
+
+   <p>
+     <img src="assets/motoedit.jpg" alt="Tap pencil icon to rename motorcycle" width="180" />
+     <img src="assets/motoedited.jpg" alt="Enter custom motorcycle name" width="180" />
+     <img src="assets/homenewname.jpg" alt="Home screen showing renamed motorcycle" width="180" />
+   </p>
+
+---
+
+### 2. Add Your Navigation & Riding Apps
+1. On the MotoSyn home screen, tap **`Add App`** to open the app picker dialog.
+2. Select the apps you want to use on your TFT (e.g., **Google Maps**, **Kurviger**, **Calimoto**, **Mappy**—you can add as many as you like), then tap **`Done`**.
+
+   <p>
+     <img src="assets/addapp.jpg" alt="Select apps in the Add App dialog" width="220" />
+     <img src="assets/homeapp.jpg" alt="Added apps shown on MotoSyn home screen" width="220" />
+   </p>
+
+---
+
+### 3. Connect & Grant Required Permissions
+1. Tap to connect your motorcycle (even if the TFT is currently off, MotoSyn will stay in standby and connect automatically as soon as the bike powers on).
+2. On your first connection, MotoSyn will notify you that required permissions have not been granted yet. Tap **`Open Permission Settings`**.
+
+   <img src="assets/nopermit.jpg" alt="Missing permissions prompt in MotoSyn" width="220" />
+
+3. Enable all listed permissions in the MotoSyn permission manager.
+   > **Note on Android Security:** Due to Android system security restrictions, special permissions (such as Display Over Other Apps, Modify System Settings, or Notification Access) cannot be toggled directly inside the app. Tapping those switches will automatically redirect you to the corresponding Android system settings screen—enable the permission there and press **Back** to return to MotoSyn.
+
+<!-- TODO: Step 4 - Configure Shizuku integration -->
+
+
+---
+
+
 ## Tested Motorcycles & Call for Testers
 
 > [!NOTE]
