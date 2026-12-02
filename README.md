@@ -129,11 +129,46 @@ You've installed **MotoSyn** and **Shizuku**—now what? Follow these steps to p
 3. Enable all listed permissions in the MotoSyn permission manager.
    > **Note on Android Security:** Due to Android system security restrictions, special permissions (such as Display Over Other Apps, Modify System Settings, or Notification Access) cannot be toggled directly inside the app. Tapping those switches will automatically redirect you to the corresponding Android system settings screen—enable the permission there and press **Back** to return to MotoSyn.
 
-<!-- TODO: Step 4 - Configure Shizuku integration -->
-
-
 ---
 
+### 4. Configure & Authorize Shizuku (Required for Full-Screen Resolution)
+MotoSyn needs a small helper to change the screen size. You do it once: after that it is no longer needed for resolution alone.
+
+> **Need extra help?** You can also find these step-by-step instructions directly inside **MotoSyn** (**Settings → Shizuku & Setup → SHIZUKU Instructions**), as well as plenty of detailed video tutorials on **YouTube** by searching for *"Shizuku wireless debugging setup"*.
+
+<details>
+<summary><strong>SHIZUKU Instructions (Click to expand)</strong></summary>
+
+#### What Shizuku is Used For
+1. **Screen resolution change & restore:** Allows MotoSyn to adjust the phone's resolution for full-screen mirroring on the TFT. It is configured the first time and, once the required permissions are granted, it does not need to stay active for resolution alone.
+2. **Force close background apps (optional):** When opening an app included in MotoSyn, it closes background processes of other included apps (useful e.g. with multiple navigation apps) to avoid conflicts or interference. Apps remain in Recents and can be reopened from there if needed.
+
+#### First Installation
+1. Install **Shizuku** from the Google Play Store.
+2. Turn on **Developer options**: open **Settings → About phone** (or *About device*) and tap 7 times on **Build number** (or *Version number*, depending on phone) until *"You are now a developer"* appears. If it does not appear, repeat tapping sequence.
+3. Make sure you are connected to a **Wi-Fi network**.
+4. Open **Shizuku** (from MotoSyn or app drawer) and choose **Pairing** under *"Start via Wireless debugging"*: a page opens with a button to open **Developer options** → tap **Wireless debugging** to open its page (turning on the outer switch is not enough).
+5. **Pair:** on the Wireless debugging page tap **Pair device with pairing code**, enter the numeric code in the Shizuku notification and confirm.
+6. **Start Shizuku:** return to **Shizuku** and tap **Start**. Wait until the window shows the service is started (upon completion the window closes by itself). Shizuku is now installed and active.
+
+#### MotoSyn Permissions
+1. **Authorize Resolution (recommended/required step for resolution change):** return to MotoSyn **Settings**, open **Shizuku & Setup**, under *"Resolution permissions inclusion"* tap **Prepare** and wait for **Ready**. For resolution alone Shizuku is no longer needed (and you could even uninstall it, but keep it if you want optional services).
+2. **Enable "Close apps" (optional):** requires running Shizuku service; tap switch to turn on.
+   > **Note:** After a phone reboot or Wi-Fi network change, the Shizuku service may stop; in that case just restart the service (normally the pairing code does not need to be repeated—standard Android security behavior without root).
+
+> **Xiaomi / POCO:** If the Shizuku notification does not show the code, open system **Settings → Notifications → Shizuku** and change the notification style from *"Notification shade"* to *"Android"*.
+>
+> **Xiaomi / Redmi / POCO / HyperOS:** To allow automatic app closing via Shizuku, enable **"USB debugging (Security settings)"** in the phone's Developer Options.
+
+#### Troubleshooting
+* **Shizuku does not start:** repeat step 4 (pair with code), then step 5.
+* **Permissions say Start Shizuku first:** open **Shizuku**, tap **Start** and come back here.
+* **The resolution is not applied:** open **Shizuku**, tap **Start**, then in Permissions tap **Prepare now**.
+* **You changed phone or cleared MotoSyn data:** do everything again from the start.
+
+</details>
+
+---
 
 ## Tested Motorcycles & Call for Testers
 
@@ -143,7 +178,7 @@ You've installed **MotoSyn** and **Shizuku**—now what? Follow these steps to p
 
 | Motorcycle | Status | Notes |
 | :--- | :---: | :--- |
-| **Voge DS800X Rally** | ✅ Work | Primary development & daily road-testing bike; full-screen mirroring, resolution adaptation, clock, and auto-reconnect validated. |
+| **Voge DS800X Rally** | ✅ Working | Primary development & daily road-testing bike; full-screen mirroring, resolution adaptation, clock, and auto-reconnect validated. |
 | *Other Carbit / EasyConnection TFT Bikes* | 🧪 Testers Needed | Compatibility untested — looking for community feedback and real-world road tests. |
 
 ---
