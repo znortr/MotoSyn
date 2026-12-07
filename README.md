@@ -238,7 +238,7 @@ Shizuku is a small helper app that lets MotoSyn change your phone's screen size.
 | :--- | :--- |
 | Can't install the app (greyed-out button) | Check work profiles, company (MDM) policies, or restricted settings. Re-download the APK. |
 | Screen resolution looks stuck or wrong | Press your phone's **power button** (screen off, then back on) — native resolution is restored immediately. |
-| I'm stuck: the app crashed and I have the wrong resolution or a black screen | RRestart the phone normally. You don't need Shizuku and you don't need to reinstall: at the lock screen dimming is already off (full brightness) and the native resolution comes back on its own in about 50 seconds, even before you unlock. Want it back instantly? Press the power button (screen off, then on). |
+| I'm stuck: the app crashed and I have the wrong resolution or a black screen | Restart the phone normally. You don't need Shizuku and you don't need to reinstall: at the lock screen dimming is already off (full brightness) and the native resolution comes back on its own in about 50 seconds, even before you unlock. Want it back instantly? Press the power button (screen off, then on). |
 | Shizuku won't start | Repeat the pairing-with-code step, then tap **Start**. |
 | Resolution doesn't change | Open Shizuku → **Start** → in Permissions tap **Prepare now**. |
 | Stopped working after a restart | Restart the Shizuku service (usually no need to re-pair). |
